@@ -68,8 +68,6 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=JhonatanVeri&theme=radical&hide_border=true&disable_animations=true" alt="Contribution streak" />
-
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JhonatanVeri&theme=radical" alt="Contributions over the last year" width="85%" />
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JhonatanVeri&theme=radical" alt="Repositories per language" />
