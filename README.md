@@ -6,28 +6,38 @@
 
 <br />
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white" alt="React" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-
 </div>
 
-## 🚀 Featured projects
+## <img src="assets/tecnologias.svg" width="22" alt="" /> Tech stack
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=py,fastapi,django,ts,react,nextjs,flutter,postgres,mongodb,docker,githubactions" alt="Python, FastAPI, Django, TypeScript, React, Next.js, Flutter, PostgreSQL, MongoDB, Docker, GitHub Actions" />
+</div>
+
+## <img src="assets/proyectos.svg" width="22" alt="" /> Featured projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/JhonatanVeri/DWH-SPOTIFY-WRAPPED-"><img src="assets/dwh.jpg" alt="Spotify Wrapped DWH" /></a>
+<h3><a href="https://github.com/JhonatanVeri/DWH-SPOTIFY-WRAPPED-">Spotify Wrapped DWH</a></h3>
+<p>Personal data warehouse that syncs and visualizes listening history. Built in a team of two.</p>
+<p><code>FastAPI</code> <code>React</code> <code>PostgreSQL</code> <code>ETL</code></p>
+<p><a href="https://dwh-spotify-wrapped.vercel.app"><img src="https://img.shields.io/badge/Live_demo-1DB954?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/JhonatanVeri/nexlog"><img src="assets/nexlog.jpg" alt="NexLog" /></a>
 <h3><a href="https://github.com/JhonatanVeri/nexlog">NexLog</a></h3>
 <p>Logging and traceability for a fintech, with tamper-evident audit logs and a web dashboard. Team project that I extended.</p>
 <p><code>FastAPI</code> <code>MongoDB</code> <code>React</code> <code>Docker</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/JhonatanVeri/investigar-ai"><img src="assets/investigar.jpg" alt="Investigar.ai" /></a>
+<h3><a href="https://github.com/JhonatanVeri/investigar-ai">Investigar.ai</a></h3>
+<p>AI research assistant for Universidad de Pamplona: chat, documents, deep search and writing support.</p>
+<p><code>FastAPI</code> <code>PostgreSQL</code> <code>Gemini</code> <code>JavaScript</code></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/JhonatanVeri/minimu">MINIMU</a></h3>
@@ -36,13 +46,7 @@
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/JhonatanVeri/DWH-SPOTIFY-WRAPPED-">Spotify Wrapped DWH</a></h3>
-<p>Personal data warehouse that syncs and visualizes listening history. Built in a team of two.</p>
-<p><code>FastAPI</code> <code>React</code> <code>PostgreSQL</code> <code>ETL</code></p>
-<p><a href="https://dwh-spotify-wrapped.vercel.app">Live demo</a></p>
-</td>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 <h3><a href="https://github.com/JhonatanVeri/PeakSport">PeakSport</a></h3>
 <p>Web app to manage and showcase sports products, for customers and administrators.</p>
 <p><code>Python</code> <code>PostgreSQL</code> <code>JavaScript</code></p>
@@ -50,11 +54,7 @@
 </tr>
 </table>
 
-<div align="center">
-<a href="https://github.com/JhonatanVeri/nexlog"><img src="https://raw.githubusercontent.com/JhonatanVeri/nexlog/main/docs/panel/demo.gif" alt="NexLog dashboard" width="85%" /></a>
-</div>
-
-## 📊 GitHub activity
+## <img src="assets/actividad.svg" width="22" alt="" /> GitHub activity
 
 <div align="center">
 
@@ -67,7 +67,7 @@
 
 </div>
 
-## 🤝 Connect with me
+## <img src="assets/contacto.svg" width="22" alt="" /> Connect with me
 
 <div align="center">
 
