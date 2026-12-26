@@ -2,11 +2,11 @@
 
 ## <img src="assets/about.svg" width="20" alt="" /> About me
 
-<img src="assets/estudio.svg" width="16" align="center" alt="" />&nbsp;&nbsp;Systems Engineering student at Universidad de Pamplona
+<img src="assets/estudio.svg" width="15" alt="" />&nbsp;&nbsp;Systems Engineering student at Universidad de Pamplona
 
-<img src="assets/backend.svg" width="16" align="center" alt="" />&nbsp;&nbsp;I build complete systems, and enjoy the backend logic most
+<img src="assets/backend.svg" width="15" alt="" />&nbsp;&nbsp;I build complete systems, and enjoy the backend logic most
 
-<img src="assets/aprendiendo.svg" width="16" align="center" alt="" />&nbsp;&nbsp;Currently studying data structures, recursion and software architecture
+<img src="assets/aprendiendo.svg" width="15" alt="" />&nbsp;&nbsp;Currently studying data structures, recursion and software architecture
 
 ## <img src="assets/tecnologias.svg" width="20" alt="" /> Tech stack
 
