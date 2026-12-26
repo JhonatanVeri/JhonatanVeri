@@ -8,6 +8,14 @@
 
 </div>
 
+## <img src="assets/about.svg" width="22" alt="" /> About me
+
+<img src="assets/estudio.svg" width="16" alt="" /> I'm a Systems Engineering student at Universidad de Pamplona.<br />
+<img src="assets/interes.svg" width="16" alt="" /> I'm interested in software development, both frontend and backend, with a strong focus on building complete systems.<br />
+<img src="assets/aprendiendo.svg" width="16" alt="" /> I'm currently learning data structures, recursion and software architecture.<br />
+<img src="assets/colaborar.svg" width="16" alt="" /> I'm looking to collaborate on projects that help me grow as a developer and gain real-world experience.<br />
+<img src="assets/dato.svg" width="16" alt="" /> Fun fact: I enjoy frontend, but I really love building the logic behind complete backend systems.<br />
+
 ## <img src="assets/tecnologias.svg" width="22" alt="" /> Tech stack
 
 <div align="center">
