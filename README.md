@@ -1,6 +1,6 @@
 # Jhonatan Felipe Vera Rico
 
-<sub><a href="mailto:jhonatan.veraric@unipamplona.edu.co">jhonatan.veraric@unipamplona.edu.co</a> &nbsp;·&nbsp; <a href="https://dwh-spotify-wrapped.vercel.app">Spotify Wrapped demo</a></sub>
+<sub><a href="mailto:jhonatan.veraric@unipamplona.edu.co">jhonatan.veraric@unipamplona.edu.co</a></sub>
 
 ## <img src="assets/about.svg" width="20" alt="" /> About me
 
