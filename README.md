@@ -48,13 +48,15 @@
 <p><code>FastAPI</code> <code>PostgreSQL</code> <code>Gemini</code> <code>JavaScript</code></p>
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/JhonatanVeri/minimu"><img src="assets/minimu.jpg" alt="MINIMU" /></a>
 <h3><a href="https://github.com/JhonatanVeri/minimu">MINIMU</a></h3>
 <p>Multi-tenant academic management platform: backend, web and mobile app.</p>
 <p><code>Django</code> <code>Next.js</code> <code>Flutter</code> <code>PostgreSQL</code></p>
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td colspan="2" align="center" valign="top">
+<a href="https://github.com/JhonatanVeri/PeakSport"><img src="assets/peaksport.jpg" width="50%" alt="PeakSport" /></a>
 <h3><a href="https://github.com/JhonatanVeri/PeakSport">PeakSport</a></h3>
 <p>Web app to manage and showcase sports products, for customers and administrators.</p>
 <p><code>Python</code> <code>PostgreSQL</code> <code>JavaScript</code></p>
