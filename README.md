@@ -81,4 +81,6 @@
 
 <a href="mailto:jhonatan.veraric@unipamplona.edu.co"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
+<p>LinkedIn: Jhonatan Felipe Vera Rico</p>
+
 </div>
