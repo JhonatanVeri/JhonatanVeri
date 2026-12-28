@@ -6,7 +6,7 @@
 
 <img src="assets/estudio.svg" width="15" alt="" />&nbsp;&nbsp;Systems Engineering student at Universidad de Pamplona
 
-<img src="assets/backend.svg" width="15" alt="" />&nbsp;&nbsp;I build complete systems, and enjoy the backend logic most
+<img src="assets/backend.svg" width="15" alt="" />&nbsp;&nbsp;I build complete systems, enjoy the backend logic and the frontend design
 
 <img src="assets/aprendiendo.svg" width="15" alt="" />&nbsp;&nbsp;Currently studying data structures, recursion and software architecture
 
